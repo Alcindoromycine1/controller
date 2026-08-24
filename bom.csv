@@ -1,0 +1,9 @@
+Component,Manufacturer,Part Number,Quantity,Unit Price ($),Ext Price ($),Vendor,Link / Reference
+ALPSALPINE EC11 Encoder,ALPSALPINE,EC11E18244AU,1,2.24,2.24,LCSC,https://www.lcsc.com/product-detail/Rotary-Encoders_ALPSALPINE-EC11E18244AU_C202365.html
+SHOU HAN 6x6 Tactile Switches,SHOU HAN,6x6x5mm,2,0.05,0.10,LCSC,https://www.lcsc.com/product-detail/C393938.html
+0805 1kΩ Resistor (MD0),Uniroyal,0805W8F1001T5E,1,0.01,0.01,LCSC,https://www.lcsc.com/product-detail/chip-resistor-surface-mount_vo-0805-5-1k_C2889523.html
+0805 36kΩ Resistor (MD1),Uniroyal,0805W8F3602T5E,1,0.01,0.01,LCSC,https://www.lcsc.com/product-detail/C17671.html
+PCB Fabrication (2-layer),JLCPCB,Custom,1,4.00,4.00,JLCPCB,https://jlcpcb.com
+Enclosure Case,Printing Legion,Custom 3D Print,1,10.00,10.00,Printing Legion,Custom Order
+Shipping & Handling,N/A,Standard,1,17.00,17.00,N/A,N/A
+Total Cost,,,,,,,$33.36
